@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Farmer Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="lang-switch">
+        <button onclick="changeLang('en')">English</button>
+        <button onclick="changeLang('kn')">ಕನ್ನಡ</button>
+    </div>
+
+    <h2 id="main-title">Farmer Expense Tracker</h2>
+
+    <form id="farmForm">
+        <input type="text" id="crop" placeholder="Crop Name" required>
+        <select id="season">
+            <option>Kharif-ಖರೀಫ್ 2023</option>
+            <option>Rabi-ರಬಿ 2023</option>
+            <option>Summer-ಬೇಸಿಗೆ 2023</option>
+             <option>Kharif-ಖರೀಫ್ 2024</option>
+            <option>Rabi-ರಬಿ 2024</option>
+            <option>Summer-ಬೇಸಿಗೆ 2024</option>
+             <option>Kharif-ಖರೀಫ್ 2025</option>
+            <option>Rabi-ರಬಿ 2025</option>
+            <option>Summer-ಬೇಸಿಗೆ 2025</option>
+        </select>
+        
+        <input type="number" id="seeds" placeholder="Seeds Expense" optional>
+        <input type="number" id="fertilizer" placeholder="Fertilizer Expense" optional>
+        <input type="number" id="labour" placeholder="Labour Expense" optional>
+        
+        <input type="number" id="income" placeholder="Income" optional>
+        <button type="submit" id="btn-add">Add Record</button>
+    </form>
+
+    <h2 id="sub-title-1">Detailed Summary</h2>
+    <table>
+        <thead>
+            <tr>
+                <th id="th-crop">Crop</th>
+                <th id="th-season">Season</th>
+                <th id="th-seeds">Seeds</th>
+                <th id="th-fert">Fertilizer</th>
+                <th id="th-labour">Labour</th>
+                <th id="th-total-exp">Total Exp</th>
+                <th id="th-inc">Income</th>
+                <th id="th-pl">Profit/Loss</th>
+                <th color="green">action</th>
+              
+            </tr>
+        </thead>
+        <tbody id="tableData"></tbody>
+         
+    </table>
+
+    <hr>
+
+    <h3 id="sub-title-2">Season-wise Comparison</h3>
+    <table class="comparison-table">
+        <thead>
+            <tr>
+                <th id="th-comp-season">Season</th>
+                <th id="th-comp-exp">Total Expense</th>
+                <th id="th-comp-inc">Total Income</th>
+                <th id="th-net">Net Profit/Loss</th>
+            </tr>
+        </thead>
+        <tbody id="comparisonData"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>

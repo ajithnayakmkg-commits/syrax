@@ -1,0 +1,172 @@
+:root {
+    --primary: #2e7d32; /* Deep Farm Green */
+    --accent: #81c784;
+    --profit: #2e7d32;
+    --loss: #d32f2f;
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg);
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+h2, h3 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+/* Form Styling */
+#farmForm {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: inline-block;
+    max-width: 900px;
+    margin-bottom: 40px;
+}
+
+input, select {
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: var(--primary);
+}
+
+button {
+    padding: 12px 25px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background: #1b5e20;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: var(--card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+th {
+    background-color: var(--primary);
+    color: white;
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover {
+    background-color: #f1f8e9;
+}
+
+/* Profit/Loss Coloring Classes */
+.profit-text {
+    color: var(--profit);
+    font-weight: bold;
+}
+
+.loss-text {
+    color: var(--loss);
+    font-weight: bold;
+}
+hr {
+    margin: 50px auto;
+    width: 80%;
+    border: 0;
+    border-top: 1px solid #ddd;
+}
+
+.comparison-table {
+    margin-top: 20px;
+    border-top: 5px solid var(--accent); /* Adds a green top bar */
+}
+
+.comparison-table td:first-child {
+    font-weight: bold;
+    color: var(--primary);
+}
+
+/* Add a background for the comparison header to distinguish it */
+.comparison-table th {
+    background-color: #388e3c; 
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    input, select, button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+table {
+    font-size: 14px; /* Slightly smaller text for more columns */
+}
+
+input {
+    width: 140px; /* Uniform width for the row of inputs */
+}
+.delete-btn {
+    background: var(--loss);
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 4px;
+}
+.delete-btn:hover {
+    background: #a52727;
+}
+/* Make Total Expense column stand out */
+td:nth-child(6) {
+    background-color: #f9f9f9;
+    font-weight: bold;
+}
+th#th-action {
+    background-color: #555; /* Neutral color for the action header */
+}
+
+/* Make the math results clear */
+.profit-text::before {
+    content: "+ ";
+}
+.loss-text::before {
+    content: "- ";
+}
